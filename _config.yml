@@ -2,11 +2,22 @@
 
 title: Benjamin Rocheteau
 name: Benjamin Rocheteau
-description: Benjamin Rocheteau, PhD student in Economics at the Purdue Daniels School of Business. Research in banking and behavioral economics.
+# Other names people search for. Used in search-engine data, not shown on the page.
+alternate_names:
+  - Ben Rocheteau
+description: Benjamin (Ben) Rocheteau is a PhD student in Economics at Purdue University's Daniels School of Business, researching decision theory and search theory.
+
+# The site's public address. Search engines use it for page links and the sitemap.
+url: https://ben-rocheteau.github.io
+
+# Google Search Console verification code (the content="..." value of the
+# HTML tag Google gives you). Leave empty until you have one.
+google_site_verification: ""
 
 # Used in the home-page hero
 role: PhD Student in Economics
 affiliation: Purdue Daniels School of Business
+university: Purdue University
 location: West Lafayette, IN
 
 email: brochete@purdue.edu

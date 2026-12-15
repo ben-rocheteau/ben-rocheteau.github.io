@@ -64,3 +64,18 @@ If a page looks broken after an edit, the repo's Actions tab shows the build err
 ## Previewing on your own computer (optional)
 
 Install Ruby, run `bundle install` once, then `bundle exec jekyll serve` and open http://localhost:4000.
+
+## Search engines
+
+The site tells search engines who it is about: page titles, descriptions, a sitemap (`/sitemap.xml`), `robots.txt`, and structured data on the home page that lists your name, "Ben Rocheteau", Purdue University and your profile links. All of it is filled in from `_config.yml`, so keep that file accurate:
+
+- `description` is the summary Google usually shows under the link.
+- `alternate_names` lists other names people search for.
+- When you add Google Scholar, SSRN, ORCID or GitHub links, they are added to the structured data automatically.
+
+To get the site into Google faster, set it up in Google Search Console (search.google.com/search-console):
+
+1. Add `https://ben-rocheteau.github.io` as a "URL prefix" property.
+2. Choose the "HTML tag" verification method, copy the code inside `content="..."`, put it in `google_site_verification` in `_config.yml`, push, then click Verify.
+3. Under Sitemaps, submit `sitemap.xml`.
+4. Use URL Inspection on the home page and click "Request indexing".

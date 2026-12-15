@@ -32,11 +32,9 @@ github: ""
 
 # Research interests (shown on the Research page)
 interests:
+  - Decision Theory
+  - Search Theory
   - Banking
-  - Behavioral Economics
-  - Financial Stability
-  - Decision-Making Under Risk
-  - Applied Econometrics
 
 # Leave baseurl empty for a <username>.github.io repo.
 # For a project site at <username>.github.io/<repo>, set it to "/<repo>".
